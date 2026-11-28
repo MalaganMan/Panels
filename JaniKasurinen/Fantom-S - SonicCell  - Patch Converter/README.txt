@@ -27,3 +27,4 @@
 - 2026 November 9th: Fantom-S/XR Performance receive bytes fixed to match implementation without unnecessary tight condititions.
 - 2026 November 17th: Fantom-S/XR Performance write confirm caused panel to crash. Fixed by adding size to compare with received midi data.
 - 2026 November 19th: Added "nameTrim = nameTrim:gsub(":", "_")	-- Replace by" to replace ":" in save dialog to work with "_" in pc computers.
+- 2026 November 28th: SRX Patch selection corrected for 129. 257, 385 by replacing ">" with ">=" in code. Added SRX patch names for SRX 1-12 and SRX-98
