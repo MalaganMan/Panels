@@ -29,3 +29,4 @@
 - 2026 November 19th: Added "nameTrim = nameTrim:gsub(":", "_")	-- Replace by" to replace ":" in save dialog to work with "_" in pc computers.
 - 2026 November 28th: SRX Patch selection corrected for 129. 257, 385 by replacing ">" with ">=" in code. Added SRX patch names for SRX 1-12 and SRX-98
 - 2026 November 29th: SRX Waves added for SRX-01-12 and SRX-98 (SRX-97 John Lord's Rock Organ shows internal wavelist. I have no correct wavelist.)
+- 2026 November 30th: Wave bank selection added.
