@@ -30,4 +30,4 @@
 - 2026 November 28th: SRX Patch selection corrected for 129. 257, 385 by replacing ">" with ">=" in code. Added SRX patch names for SRX 1-12 and SRX-98
 - 2026 November 29th: SRX Waves added for SRX-01-12 and SRX-98 (SRX-97 John Lord's Rock Organ shows internal wavelist. I have no correct wavelist.)
 - 2026 November 30th: Wave bank selection added.
-- 2026 December 1st: Extra Micro Tuning Scales added. Also All notes Micro Tuning shift added.
+- 2026 December 1st: Extra Micro Tuning Scales added. Also All notes Micro Tuning shift added. Beam and Pedal Control Assign added for Fantom.
