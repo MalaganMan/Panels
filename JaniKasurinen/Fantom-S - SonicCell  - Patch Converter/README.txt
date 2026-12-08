@@ -33,3 +33,4 @@
 - 2026 December 1st: Extra Micro Tuning Scales added. Also All notes Micro Tuning shift added. Beam and Pedal Control Assign added for Fantom.
 - 2026 December 4th: Sample and Multi Sample names are fetched to panel now. Also Patch names can be fetched to Fantom and SonicCell with buttons.
 - 2026 December 6th: Corrected fetching of User and Card Sample names.
+- 2026 December 8th: Fixed missing variable promlem in additional sample listing functions.
