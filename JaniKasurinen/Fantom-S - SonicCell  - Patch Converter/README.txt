@@ -34,3 +34,4 @@
 - 2026 December 4th: Sample and Multi Sample names are fetched to panel now. Also Patch names can be fetched to Fantom and SonicCell with buttons.
 - 2026 December 6th: Corrected fetching of User and Card Sample names.
 - 2026 December 8th: Fixed missing variable promlem in additional sample listing functions.
+- 2026 December 10th: Fixed missing variable promlem in Change Waves functions.
