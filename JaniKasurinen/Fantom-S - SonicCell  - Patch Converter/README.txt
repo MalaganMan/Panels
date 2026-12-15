@@ -35,3 +35,4 @@
 - 2026 December 6th: Corrected fetching of User and Card Sample names.
 - 2026 December 8th: Fixed missing variable promlem in additional sample listing functions.
 - 2026 December 10th: Fixed missing variable promlem in Change Waves functions.
+- 2026 December 15th: Took away VST indexes from dangerous buttons. Put all buttons to 0 before saving the panel to prevent them triggering on my DAW in VST panel.
