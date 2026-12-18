@@ -90,4 +90,4 @@
 - UPDATE 2026 August 27th AX000 panel: CC Control Number has no more CC to mess it up.
 - UPDATE 2026 August 31st AX000 panel: V-Distortion Presence value range corrected to 0 - 20.
 - UPDATE 2026 September 1st Panel file renamed to: YAMAHA A5000 A4000 A3000 Editor.bpanelz
-
+- UPDATE 2026 December 18th: Panel file renamed to: YAMAHA A5000 A4000 A3000.bpanelz". "SampleBankTable" correctred to "SequenceTable" in line 389 of ObjectsToList -function. Renaming macro fixed to be on the right page every time before renaming.
